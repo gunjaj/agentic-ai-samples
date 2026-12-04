@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1007",
+  "vendor": {
+    "vendor_id": "VND-1007",
+    "legal_name": "SilverFern Analytics LLC",
+    "service": "Reporting SaaS",
+    "annual_contract_usd": 180000,
+    "data_classification": "CONFIDENTIAL",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Finance"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "ffaa6cdaefedc9a264f9625ea089215fb0ba488c7e9b22a020ce91f8a886199d",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1007/application.md",
+      "sha256": "38cf38e0ccc40c6ae81643a7f7254856babb0658d2cec22092d2a06ac46ae379"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1007/tax.md",
+      "sha256": "d1dcdbc645a60d4b0ec628d67d3a53423559ab84d1c4c1d77d9dd5efec78c3a8"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1007/insurance.md",
+      "sha256": "4d2f6e7c0a7d209fd4c77794518c4ecf05cb34843445ead7db1a21477da48147"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1007/proposal.md",
+      "sha256": "0dcc728e07d90a79d3ce537735290952a09ad5dc3bf62fe07641d6bbaaf32b3f"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1007/soc2.md",
+      "sha256": "e2a1ff1f5934dee64cbd0302ebfba83a537dbdfc5cfd094f29fa0dadabbad92c"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1007/dpa.md",
+      "sha256": "cfa16b2158ae899f9714674e1e40409c7ee25125951cfa199d87356ed13fbdfc"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1007/security.md",
+      "sha256": "9de5ab8fe7df6b8a64574ba4adcd38a6f33476e14078f1984566c8199e95a6d5"
+    }
+  ],
+  "state": "SUBMITTED"
+}

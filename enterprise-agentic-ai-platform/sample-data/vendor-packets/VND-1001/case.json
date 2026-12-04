@@ -1,0 +1,51 @@
+{
+  "case_id": "CASE-1001",
+  "vendor": {
+    "vendor_id": "VND-1001",
+    "legal_name": "VertexCloud Solutions LLC",
+    "service": "Financial analytics SaaS",
+    "annual_contract_usd": 275000,
+    "data_classification": "CONFIDENTIAL",
+    "critical_service": true,
+    "hosting_country": "US",
+    "department": "Finance"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "8de53f49942e041448b6351956f951b7c5ffb44a54cf06e185e92f48c26c4c4f",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1001/application.md",
+      "sha256": "6dd15fe6e9409e40110de3e616bb0518cde83ba54e2bb796d606e1808c1b9737"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1001/tax.md",
+      "sha256": "223119f9f66e7d578ed15b9dff144790f4dd42335c4956d91474c126171ead86"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1001/insurance.md",
+      "sha256": "6aeedc39596e2319c9cd17e28f510588b09144af470bb1c7c0e7830800529fe4"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1001/proposal.md",
+      "sha256": "14d4f05e12147c6dc906b65d1080cd78d1634c9cf9b7bf12d5ce9efaa88dce21"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1001/dpa.md",
+      "sha256": "c0306a9a745b7cc0d8097a1783718b40832259acbfed55bdaf5f8730fc328777"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1001/security.md",
+      "sha256": "f4f7ef32f4ee6481a021cf349ae57e6c32c78e3b365d7f4dd0ef839b7d3d4038"
+    }
+  ],
+  "state": "SUBMITTED"
+}

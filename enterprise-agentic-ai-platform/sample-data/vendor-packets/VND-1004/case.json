@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1004",
+  "vendor": {
+    "vendor_id": "VND-1004",
+    "legal_name": "Northstar Ledger Labs LLC",
+    "service": "Accounting SaaS",
+    "annual_contract_usd": 140000,
+    "data_classification": "CONFIDENTIAL",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Finance"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "853cf5cf0437790909b72c01c06c774c39db21b16c67159d9f3c07dde87767b2",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1004/application.md",
+      "sha256": "cedb41da0cb1820a3d19c22060f7892399c82fe3dd1a0bb5c65fdcb31884a459"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1004/tax.md",
+      "sha256": "624ee781633ab0b699712fe81943d93957c3b063ff589b0e17574863f5123e63"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1004/insurance.md",
+      "sha256": "eb64ef040c87047fbcd49fc20931906cbbc30efe9f56274a79cca8d999cafe46"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1004/proposal.md",
+      "sha256": "cbfa1c8180bc3c08d4f69dcf0a16062e5e3c9b3e17331dc1108285c0a8adcc0b"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1004/soc2.md",
+      "sha256": "7c70900682993b1c2d7d9e1ab3adcb20bc54e416efd04f504dd6a2df298c333a"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1004/dpa.md",
+      "sha256": "5ad59acfba6f2a04eca17e0ad9e32a8a77b3f40ee9fdf025c60867f278fc5402"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1004/security.md",
+      "sha256": "5999d35a92f04a802a96a697a80f062b1e3118cdecd05607c750062da3ebd8d9"
+    }
+  ],
+  "state": "SUBMITTED"
+}

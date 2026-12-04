@@ -1,0 +1,32 @@
+[
+  {
+    "sub": "demo-procurement-01",
+    "username": "analyst.demo",
+    "group": "ProcurementUser",
+    "permissions": [
+      "submit",
+      "read_own",
+      "request_registration"
+    ]
+  },
+  {
+    "sub": "demo-director-01",
+    "username": "director.demo",
+    "group": "ProcurementDirector",
+    "permissions": [
+      "review",
+      "approve_procurement",
+      "reject"
+    ]
+  },
+  {
+    "sub": "demo-security-01",
+    "username": "security.demo",
+    "group": "SecurityReviewer",
+    "permissions": [
+      "review",
+      "approve_security",
+      "reject"
+    ]
+  }
+]

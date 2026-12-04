@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1006",
+  "vendor": {
+    "vendor_id": "VND-1006",
+    "legal_name": "BlueQuarry Logistics LLC",
+    "service": "Regional freight",
+    "annual_contract_usd": 95000,
+    "data_classification": "PUBLIC",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Operations"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "11cc38d1af2e2aee737f3be651de44fb087e57d99f3aafc6d23c99f7b22e472d",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1006/application.md",
+      "sha256": "941e5b39cf7cefa507e5b3792d8b4b36405cbe132f5037a0b74f5c691e08a1fc"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1006/tax.md",
+      "sha256": "75f053a3c2400197c7539aca2318d3c0da2a9590842e596d69ce642b453a2555"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1006/insurance.md",
+      "sha256": "ab60bd2b746e1c99f1281b2557da281627530dbdd9db5b6b401bb13b3a993582"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1006/proposal.md",
+      "sha256": "fc8feca0e3e5262de6b2903714ad69280ce9f3511adeb6a943cb8992a46d36a2"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1006/soc2.md",
+      "sha256": "9a6ce888d15f9932005aecbbec58f6ae7189a85a9532b4b7cd58a544f54a6f7f"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1006/dpa.md",
+      "sha256": "22020c36a76a4dde0765b4e6756d0e12f826ec5060c53b9120773df5258d6c6c"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1006/security.md",
+      "sha256": "54cf88cab494deacc20e900b16a71c961a7b7083b7c0b0c801206c1a869879c0"
+    }
+  ],
+  "state": "SUBMITTED"
+}

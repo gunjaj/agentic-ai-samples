@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1005",
+  "vendor": {
+    "vendor_id": "VND-1005",
+    "legal_name": "CedarPeak Systems LLC",
+    "service": "Equipment leasing",
+    "annual_contract_usd": 325000,
+    "data_classification": "PUBLIC",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Operations"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "97eef2296b32c3442e4da3270fd8dab972ea780f2d4bd7d1018fb7bb0a7f8890",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1005/application.md",
+      "sha256": "64eca1a33cf617ed18c0bbbd85fa84e93c0e51323e5f8d063d7aa6380b47aff4"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1005/tax.md",
+      "sha256": "dbc1df6b5306427cd0251a297a28b8b4133057d545449a6aa8f43a1f32abd783"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1005/insurance.md",
+      "sha256": "2700e70133da5c85fd95340156eab1022bc924fb6ba9b37ec97d11e8ca799e94"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1005/proposal.md",
+      "sha256": "38234c5c5874cc779ffe2c935737aad863910825fd77905d021471d3e0c4eec9"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1005/soc2.md",
+      "sha256": "c1bd2f78f92d821f778654b48ea647ed66bca6ac5ee11ff5373f0ea087782b0d"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1005/dpa.md",
+      "sha256": "4cebe97edab0b0aa1879ee7a02ae990b0f456e1842673947a3a216d18d6e267d"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1005/security.md",
+      "sha256": "7f6de82ad2a4af641658190e69054d8d72052119adf6f17d20fb535bf5a15f62"
+    }
+  ],
+  "state": "SUBMITTED"
+}

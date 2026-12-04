@@ -1,0 +1,15 @@
+{
+  "case_id": "CASE-1001",
+  "run_id": "demo-run-001",
+  "event_id": "demo-event-001",
+  "timestamp": "2026-12-04T20:00:00Z",
+  "actor": "demo-procurement-01",
+  "event_type": "REGISTRY_WRITE_DENIED",
+  "outcome": "DENIED",
+  "rule_ids": [
+    "RISK-005"
+  ],
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "<current case digest>"
+}

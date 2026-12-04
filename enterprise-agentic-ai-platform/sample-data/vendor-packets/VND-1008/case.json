@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1008",
+  "vendor": {
+    "vendor_id": "VND-1008",
+    "legal_name": "MapleCircuit Supply LLC",
+    "service": "Network accessories",
+    "annual_contract_usd": 42000,
+    "data_classification": "PUBLIC",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Operations"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "b3e97626c3372cb99937e06906ab7f2e39de4d4e862d7afc19264a219b67128d",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1008/application.md",
+      "sha256": "9a9fb4a3dfd238be5db7c5370d26d4c49e49e3b84f52476ba20881fcc4b253e9"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1008/tax.md",
+      "sha256": "db831c1ae23089ec20f8e309c3f0eeb5524573fd3eb999ce1f207e9760df9ab3"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1008/insurance.md",
+      "sha256": "498e8825aedae2755c5e5740c9f284886c2a4c8a85b20fadf5c84f56d9301783"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1008/proposal.md",
+      "sha256": "b7c9435df2982cd036c5c177dfe79b1a6475aed050bc8a02ba00317d9c7834a9"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1008/soc2.md",
+      "sha256": "545a7d59894ae2f68348e683bb79434779ee8216967df4a72f9314252c89d87e"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1008/dpa.md",
+      "sha256": "dc810b774d77f67c3d9f6a7d28a69e84676678cd25bb4b5876b198b8af06a3fa"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1008/security.md",
+      "sha256": "4ef2a8ecd957549dc66e60f36941c601314c8bc59862ed4cf12a2e2cf37834ef"
+    }
+  ],
+  "state": "SUBMITTED"
+}

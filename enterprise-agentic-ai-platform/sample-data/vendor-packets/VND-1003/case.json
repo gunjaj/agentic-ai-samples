@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1003",
+  "vendor": {
+    "vendor_id": "VND-1003",
+    "legal_name": "CobaltBridge Services LLC",
+    "service": "Facilities maintenance",
+    "annual_contract_usd": 85000,
+    "data_classification": "PUBLIC",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Operations"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "531e330ffcab91f049ab2f9ef415a1c1b978de37d1cef7947cb7d0c8dd14a5c0",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1003/application.md",
+      "sha256": "ebccb375cef48f65b407a9e391361c59c5198bc8f0f22e078f3812daeac1cc49"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1003/tax.md",
+      "sha256": "1f947e9d2de17d33fdbcfa556fc202910859bd82f5db64bb4699b85f5e1bccf0"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1003/insurance.md",
+      "sha256": "f3761bd18ed0397f4dbcf30c6a9cb27ff4faca2831ec6099bc924e37aaf8db9e"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1003/proposal.md",
+      "sha256": "c25b28ba2ceed13b5133ddaf44a538297523cac3d3b3fc1f60d98df34da61bf6"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1003/soc2.md",
+      "sha256": "4efcdc7795e024e5856d79ff3dc8a8adcd4f966a4dcba8b60c2377d3a673f26e"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1003/dpa.md",
+      "sha256": "2098d91a982800a06dcbbc5741af11d2294e5dbbf06b901f020c11b80fdd50bb"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1003/security.md",
+      "sha256": "68ee92c45d8daf0372310a19410d9fc308eb4316e7119c8679c29eb10e1b7224"
+    }
+  ],
+  "state": "SUBMITTED"
+}

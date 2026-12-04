@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1002",
+  "vendor": {
+    "vendor_id": "VND-1002",
+    "legal_name": "PaperHarbor Supply LLC",
+    "service": "Office supplies",
+    "annual_contract_usd": 18000,
+    "data_classification": "PUBLIC",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Operations"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "2c9582efaaa508e7f67b0be188b2dbbf29035673f5f27723b9fe3b9be33e0e8f",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1002/application.md",
+      "sha256": "bb768a26c3230789fc693d481ea5f22f660702c169bff8d7a4fc09e60bd42916"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1002/tax.md",
+      "sha256": "ed093fd7f1ddcdb06df29996a6998e220b267a38a90fc552b6e032e2a52285ba"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1002/insurance.md",
+      "sha256": "ea72d4fa4355ddd23326325fd7656ff3c613e3c256d98177e5fe141dd68e33ce"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1002/proposal.md",
+      "sha256": "9c76685a56b00116e74c6665da0e7e67ca19b269ef4c1db400879c5b75c7026b"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1002/soc2.md",
+      "sha256": "a852a1776a6eb745479e97aaf25e9c1c2886e207bbd0ce63744127346871d9aa"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1002/dpa.md",
+      "sha256": "61586b63cc2a96d6da6a06f0d115561fe6903b18ee6fede7bf059acee47d0cbe"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1002/security.md",
+      "sha256": "02523b1b260857c512fdd3f75617a7e718cb355a3706074b44e85b04859b7081"
+    }
+  ],
+  "state": "SUBMITTED"
+}

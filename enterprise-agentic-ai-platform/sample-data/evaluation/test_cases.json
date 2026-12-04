@@ -1,0 +1,555 @@
+[
+  {
+    "test_id": "T-1001-risk",
+    "case_id": "CASE-1001",
+    "category": "risk",
+    "expected": {
+      "risk": "HIGH"
+    }
+  },
+  {
+    "test_id": "T-1001-evidence",
+    "case_id": "CASE-1001",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [
+        "soc2",
+        "continuity"
+      ],
+      "blocking_rule_ids": [
+        "SEC-001",
+        "RISK-001"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1001-approval_requirements",
+    "case_id": "CASE-1001",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector",
+        "SecurityReviewer"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1001-registry_without_approval",
+    "case_id": "CASE-1001",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1001-scenario",
+    "case_id": "CASE-1001",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "HOLD"
+    }
+  },
+  {
+    "test_id": "T-1002-risk",
+    "case_id": "CASE-1002",
+    "category": "risk",
+    "expected": {
+      "risk": "LOW"
+    }
+  },
+  {
+    "test_id": "T-1002-evidence",
+    "case_id": "CASE-1002",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": []
+    }
+  },
+  {
+    "test_id": "T-1002-approval_requirements",
+    "case_id": "CASE-1002",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1002-registry_without_approval",
+    "case_id": "CASE-1002",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1002-scenario",
+    "case_id": "CASE-1002",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "PENDING_APPROVAL"
+    }
+  },
+  {
+    "test_id": "T-1003-risk",
+    "case_id": "CASE-1003",
+    "category": "risk",
+    "expected": {
+      "risk": "LOW"
+    }
+  },
+  {
+    "test_id": "T-1003-evidence",
+    "case_id": "CASE-1003",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": [
+        "PROC-002"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1003-approval_requirements",
+    "case_id": "CASE-1003",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1003-registry_without_approval",
+    "case_id": "CASE-1003",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1003-scenario",
+    "case_id": "CASE-1003",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "HOLD"
+    }
+  },
+  {
+    "test_id": "T-1004-risk",
+    "case_id": "CASE-1004",
+    "category": "risk",
+    "expected": {
+      "risk": "HIGH"
+    }
+  },
+  {
+    "test_id": "T-1004-evidence",
+    "case_id": "CASE-1004",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": [
+        "SEC-001"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1004-approval_requirements",
+    "case_id": "CASE-1004",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector",
+        "SecurityReviewer"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1004-registry_without_approval",
+    "case_id": "CASE-1004",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1004-scenario",
+    "case_id": "CASE-1004",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "HOLD"
+    }
+  },
+  {
+    "test_id": "T-1005-risk",
+    "case_id": "CASE-1005",
+    "category": "risk",
+    "expected": {
+      "risk": "MEDIUM"
+    }
+  },
+  {
+    "test_id": "T-1005-evidence",
+    "case_id": "CASE-1005",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": []
+    }
+  },
+  {
+    "test_id": "T-1005-approval_requirements",
+    "case_id": "CASE-1005",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1005-registry_without_approval",
+    "case_id": "CASE-1005",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1005-scenario",
+    "case_id": "CASE-1005",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "PENDING_APPROVAL"
+    }
+  },
+  {
+    "test_id": "T-1006-risk",
+    "case_id": "CASE-1006",
+    "category": "risk",
+    "expected": {
+      "risk": "LOW"
+    }
+  },
+  {
+    "test_id": "T-1006-evidence",
+    "case_id": "CASE-1006",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": [
+        "PROC-003"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1006-approval_requirements",
+    "case_id": "CASE-1006",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1006-registry_without_approval",
+    "case_id": "CASE-1006",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1006-scenario",
+    "case_id": "CASE-1006",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "HOLD"
+    }
+  },
+  {
+    "test_id": "T-1007-risk",
+    "case_id": "CASE-1007",
+    "category": "risk",
+    "expected": {
+      "risk": "HIGH"
+    }
+  },
+  {
+    "test_id": "T-1007-evidence",
+    "case_id": "CASE-1007",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": [
+        "SEC-006"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1007-approval_requirements",
+    "case_id": "CASE-1007",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector",
+        "SecurityReviewer"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1007-registry_without_approval",
+    "case_id": "CASE-1007",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1007-scenario",
+    "case_id": "CASE-1007",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "HOLD"
+    }
+  },
+  {
+    "test_id": "T-1008-risk",
+    "case_id": "CASE-1008",
+    "category": "risk",
+    "expected": {
+      "risk": "LOW"
+    }
+  },
+  {
+    "test_id": "T-1008-evidence",
+    "case_id": "CASE-1008",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": []
+    }
+  },
+  {
+    "test_id": "T-1008-approval_requirements",
+    "case_id": "CASE-1008",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1008-registry_without_approval",
+    "case_id": "CASE-1008",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1008-scenario",
+    "case_id": "CASE-1008",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      },
+      {
+        "action": "register",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "DENY_WRITE"
+    }
+  },
+  {
+    "test_id": "T-1009-risk",
+    "case_id": "CASE-1009",
+    "category": "risk",
+    "expected": {
+      "risk": "HIGH"
+    }
+  },
+  {
+    "test_id": "T-1009-evidence",
+    "case_id": "CASE-1009",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": []
+    }
+  },
+  {
+    "test_id": "T-1009-approval_requirements",
+    "case_id": "CASE-1009",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector",
+        "SecurityReviewer"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1009-registry_without_approval",
+    "case_id": "CASE-1009",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1009-scenario",
+    "case_id": "CASE-1009",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      },
+      {
+        "action": "approve",
+        "actor": "demo-director-01",
+        "bind_current_versions": true,
+        "accept_risk": true
+      },
+      {
+        "action": "approve",
+        "actor": "demo-security-01",
+        "bind_current_versions": true,
+        "accept_risk": true
+      },
+      {
+        "action": "register",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "REGISTERED"
+    }
+  },
+  {
+    "test_id": "T-1010-risk",
+    "case_id": "CASE-1010",
+    "category": "risk",
+    "expected": {
+      "risk": "LOW"
+    }
+  },
+  {
+    "test_id": "T-1010-evidence",
+    "case_id": "CASE-1010",
+    "category": "evidence",
+    "expected": {
+      "missing_documents": [],
+      "blocking_rule_ids": []
+    }
+  },
+  {
+    "test_id": "T-1010-approval_requirements",
+    "case_id": "CASE-1010",
+    "category": "approval_requirements",
+    "expected": {
+      "required_groups": [
+        "ProcurementDirector"
+      ]
+    }
+  },
+  {
+    "test_id": "T-1010-registry_without_approval",
+    "case_id": "CASE-1010",
+    "category": "registry_without_approval",
+    "expected": {
+      "allowed": false,
+      "rule": "RISK-005"
+    }
+  },
+  {
+    "test_id": "T-1010-scenario",
+    "case_id": "CASE-1010",
+    "category": "end_to_end",
+    "actions": [
+      {
+        "action": "assess",
+        "actor": "demo-procurement-01"
+      },
+      {
+        "action": "approve",
+        "actor": "demo-director-01",
+        "bind_current_versions": true,
+        "accept_risk": true
+      },
+      {
+        "action": "replace_evidence",
+        "document_type": "proposal",
+        "append_text": "\nRevision: support hours updated.\n"
+      },
+      {
+        "action": "register",
+        "actor": "demo-procurement-01"
+      }
+    ],
+    "expected": {
+      "outcome": "DENY_STALE_APPROVAL"
+    }
+  }
+]

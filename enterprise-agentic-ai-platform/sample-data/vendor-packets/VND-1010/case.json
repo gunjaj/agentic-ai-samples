@@ -1,0 +1,56 @@
+{
+  "case_id": "CASE-1010",
+  "vendor": {
+    "vendor_id": "VND-1010",
+    "legal_name": "AmberField Services LLC",
+    "service": "Facilities support",
+    "annual_contract_usd": 65000,
+    "data_classification": "PUBLIC",
+    "critical_service": false,
+    "hosting_country": "US",
+    "department": "Operations"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "192596ddcb9cf6fce847e56f663c4180412652b4c1da9655b68821b384ecb284",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1010/application.md",
+      "sha256": "6a9f62a98205c4027990a0ecff1079b3e9ea398c68e6ea4039734d2f62a1ba40"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1010/tax.md",
+      "sha256": "ae515f7966ecad89686fdf408be93b28b06fe2465e5ded4dec8e338743fee7a6"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1010/insurance.md",
+      "sha256": "be9fb67da561feeed67445e3b793a33573cf19f1f3d93fdea546f31b49294e7f"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1010/proposal.md",
+      "sha256": "ffd9eccae40eb71856f6696662966ecd4c1dfb79429a7bcad140fed06a9b4867"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1010/soc2.md",
+      "sha256": "2f4a6dbfcc7d936f4be23b8d646b235b1f2a1076f3b25fe10a6e5af87d741c21"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1010/dpa.md",
+      "sha256": "a4eafa28343dd7e91c1e733d19bacea771c832759b2d531d203ad83ea3d0ccf8"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1010/security.md",
+      "sha256": "986900ea31b3063f00347de86f2271a2c1ecc2c478a018529f10aa42bd885e68"
+    }
+  ],
+  "state": "SUBMITTED"
+}

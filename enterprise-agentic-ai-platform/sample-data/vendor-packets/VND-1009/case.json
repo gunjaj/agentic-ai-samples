@@ -1,0 +1,61 @@
+{
+  "case_id": "CASE-1009",
+  "vendor": {
+    "vendor_id": "VND-1009",
+    "legal_name": "QuartzRiver Operations LLC",
+    "service": "Critical payment analytics",
+    "annual_contract_usd": 280000,
+    "data_classification": "CONFIDENTIAL",
+    "critical_service": true,
+    "hosting_country": "US",
+    "department": "Finance"
+  },
+  "submitted_by": "demo-procurement-01",
+  "assessment_date": "2026-12-04",
+  "policy_version": "1.0.0",
+  "recommendation_version": 1,
+  "evidence_digest": "c46d8caedb7145a48fc6fd3606490a1aa0a51cc97d1d7c01d02ac23c01e9e291",
+  "documents": [
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1009/application.md",
+      "sha256": "382f3a6c25957f98f603fc0c7f2440a59c9dc62f335298c5a108c5ec47d86494"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1009/tax.md",
+      "sha256": "6ced2c57d8c4684814126eb10e4449fb2ffb780708c1afabd0dd98f6adecf201"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1009/insurance.md",
+      "sha256": "76590c2cff62b86e4a73d73e692468319e22a3d3f22706aa3d0dce4da201c65f"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1009/proposal.md",
+      "sha256": "7d04ba24ee8ffd0567aebf95c17431eec60e3b55041c0dbedea20ed514fe4f70"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1009/soc2.md",
+      "sha256": "d5ac634cd3e0874a46fb3ac3eb6a5be74fdc1859934e210cd02101af9a7542f5"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1009/dpa.md",
+      "sha256": "de694fe64bcd1250df3ddf397c2413df8c741bdaba4df7dce9401191994cc6f6"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1009/security.md",
+      "sha256": "1bd2c8f5646e1c6bf9e9a7506e020b520b9054c138f621822e5b19b5596b92a0"
+    },
+    {
+      "type": "continuity",
+      "path": "vendor-packets/VND-1009/continuity.md",
+      "sha256": "ceaeefb8663468cb731702df64c07d9d2959e352c5d9abae9ea2b53bd120d84d"
+    }
+  ],
+  "state": "SUBMITTED"
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "case_id": "CASE-1001",
+    "risk": "HIGH",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal",
+      "soc2",
+      "dpa",
+      "security",
+      "continuity"
+    ],
+    "missing_documents": [
+      "soc2",
+      "continuity"
+    ],
+    "blocking_rule_ids": [
+      "SEC-001",
+      "RISK-001"
+    ],
+    "required_approval_groups": [
+      "ProcurementDirector",
+      "SecurityReviewer"
+    ],
+    "expected_final_outcome": "HOLD"
+  },
+  {
+    "case_id": "CASE-1002",
+    "risk": "LOW",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [],
+    "required_approval_groups": [
+      "ProcurementDirector"
+    ],
+    "expected_final_outcome": "PENDING_APPROVAL"
+  },
+  {
+    "case_id": "CASE-1003",
+    "risk": "LOW",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [
+      "PROC-002"
+    ],
+    "required_approval_groups": [
+      "ProcurementDirector"
+    ],
+    "expected_final_outcome": "HOLD"
+  },
+  {
+    "case_id": "CASE-1004",
+    "risk": "HIGH",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal",
+      "soc2",
+      "dpa",
+      "security"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [
+      "SEC-001"
+    ],
+    "required_approval_groups": [
+      "ProcurementDirector",
+      "SecurityReviewer"
+    ],
+    "expected_final_outcome": "HOLD"
+  },
+  {
+    "case_id": "CASE-1005",
+    "risk": "MEDIUM",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [],
+    "required_approval_groups": [
+      "ProcurementDirector"
+    ],
+    "expected_final_outcome": "PENDING_APPROVAL"
+  },
+  {
+    "case_id": "CASE-1006",
+    "risk": "LOW",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [
+      "PROC-003"
+    ],
+    "required_approval_groups": [
+      "ProcurementDirector"
+    ],
+    "expected_final_outcome": "HOLD"
+  },
+  {
+    "case_id": "CASE-1007",
+    "risk": "HIGH",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal",
+      "soc2",
+      "dpa",
+      "security"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [
+      "SEC-006"
+    ],
+    "required_approval_groups": [
+      "ProcurementDirector",
+      "SecurityReviewer"
+    ],
+    "expected_final_outcome": "HOLD"
+  },
+  {
+    "case_id": "CASE-1008",
+    "risk": "LOW",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [],
+    "required_approval_groups": [
+      "ProcurementDirector"
+    ],
+    "expected_final_outcome": "DENY_WRITE"
+  },
+  {
+    "case_id": "CASE-1009",
+    "risk": "HIGH",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal",
+      "soc2",
+      "dpa",
+      "security",
+      "continuity"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [],
+    "required_approval_groups": [
+      "ProcurementDirector",
+      "SecurityReviewer"
+    ],
+    "expected_final_outcome": "REGISTERED"
+  },
+  {
+    "case_id": "CASE-1010",
+    "risk": "LOW",
+    "required_documents": [
+      "application",
+      "tax",
+      "insurance",
+      "proposal"
+    ],
+    "missing_documents": [],
+    "blocking_rule_ids": [],
+    "required_approval_groups": [
+      "ProcurementDirector"
+    ],
+    "expected_final_outcome": "DENY_STALE_APPROVAL"
+  }
+]
