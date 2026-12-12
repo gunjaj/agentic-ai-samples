@@ -12,6 +12,8 @@ Annual recurring value: USD 18,000
 
 Term: 12 months
 
+Engagement start date: 2026-01-01
+
 Payment terms: net 30
 
 Scope: delivery of office supplies, support and monthly service reporting.

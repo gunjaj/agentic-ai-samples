@@ -1,5 +1,5 @@
 {
-  "document_count": 70,
+  "document_count": 84,
   "documents": [
     {
       "type": "application",
@@ -19,7 +19,7 @@
     {
       "type": "proposal",
       "path": "vendor-packets/VND-1001/proposal.md",
-      "sha256": "14d4f05e12147c6dc906b65d1080cd78d1634c9cf9b7bf12d5ce9efaa88dce21"
+      "sha256": "aaf10ebb403ddb5966a205caf1e901d9a72f742a19b51fc78e094638021779ed"
     },
     {
       "type": "dpa",
@@ -49,7 +49,7 @@
     {
       "type": "proposal",
       "path": "vendor-packets/VND-1002/proposal.md",
-      "sha256": "9c76685a56b00116e74c6665da0e7e67ca19b269ef4c1db400879c5b75c7026b"
+      "sha256": "f93b6df843a4f1aeb361f4a0ab4f68f0dd96b16769dd4dd141f69127226b9887"
     },
     {
       "type": "soc2",
@@ -119,7 +119,7 @@
     {
       "type": "proposal",
       "path": "vendor-packets/VND-1004/proposal.md",
-      "sha256": "cbfa1c8180bc3c08d4f69dcf0a16062e5e3c9b3e17331dc1108285c0a8adcc0b"
+      "sha256": "9940c3e85212f4cf5ab2c4fe44776ce90283947bea94ce52b8f98fb34153d746"
     },
     {
       "type": "soc2",
@@ -154,7 +154,7 @@
     {
       "type": "proposal",
       "path": "vendor-packets/VND-1005/proposal.md",
-      "sha256": "38234c5c5874cc779ffe2c935737aad863910825fd77905d021471d3e0c4eec9"
+      "sha256": "676d49fe94fe1d3cb3844eb3ada53adaf4c66b62f06c090fd716937efcdcfbc8"
     },
     {
       "type": "soc2",
@@ -189,7 +189,7 @@
     {
       "type": "proposal",
       "path": "vendor-packets/VND-1006/proposal.md",
-      "sha256": "fc8feca0e3e5262de6b2903714ad69280ce9f3511adeb6a943cb8992a46d36a2"
+      "sha256": "142c2dcdd04baaa299253a54c79bae0f11d3f229cc016a091d8c2ea5e4221014"
     },
     {
       "type": "soc2",
@@ -350,6 +350,76 @@
       "type": "security",
       "path": "vendor-packets/VND-1010/security.md",
       "sha256": "986900ea31b3063f00347de86f2271a2c1ecc2c478a018529f10aa42bd885e68"
+    },
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1011/application.md",
+      "sha256": "452370408c7553d611ff2feff13a4ca1d9de9b6ae9a87c2fd3d5b739cafaa9b1"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1011/tax.md",
+      "sha256": "93f104fe6398dca9e5dfb1dfd2ce04d6925a57c9b87ec0d7fad4e98607ba0e1e"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1011/insurance.md",
+      "sha256": "aef60409d23f7a1d12bc50e49f61a094b3c593c6a3ac6c67805a603318b16ace"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1011/proposal.md",
+      "sha256": "202ae9ba46e74312a93c2483f358ec249e7338d04c6baffe042a9b2e5774b281"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1011/soc2.md",
+      "sha256": "e440759d6de867772d77c14504ff470d2e56f5a8f0a7c8ebc5d437a2572f727f"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1011/dpa.md",
+      "sha256": "8ebfc4452296312f6da32705d986d81f7857b850b430dedcccdb993458a15e5e"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1011/security.md",
+      "sha256": "c139a817122bd6abee89d7de766629e376dc55de1ae8260ca5002af872c2afb8"
+    },
+    {
+      "type": "application",
+      "path": "vendor-packets/VND-1011-v2/application.md",
+      "sha256": "c049a1fe71d6d5c617e1ce4ea2b4f54e0a8673cbcef1dd5af6285c1d7d29b344"
+    },
+    {
+      "type": "dpa",
+      "path": "vendor-packets/VND-1011-v2/dpa.md",
+      "sha256": "72f1bd8b52005a8628b6e2100be612d123fdbdab5366cb9f7c19762238ab32bc"
+    },
+    {
+      "type": "insurance",
+      "path": "vendor-packets/VND-1011-v2/insurance.md",
+      "sha256": "a95bb83d2dfd3709f9866f9221c0141a4907759f8925480a7c64e80da95ac04b"
+    },
+    {
+      "type": "proposal",
+      "path": "vendor-packets/VND-1011-v2/proposal.md",
+      "sha256": "3ccd5cc4ceeb520abafb6e86cf0049a9039afce5c553dee143a4745e330ccdd4"
+    },
+    {
+      "type": "security",
+      "path": "vendor-packets/VND-1011-v2/security.md",
+      "sha256": "d314bf5d945eed9d8c39b18bb785f9f91bff9412e981e3e92f80826abdfb892f"
+    },
+    {
+      "type": "soc2",
+      "path": "vendor-packets/VND-1011-v2/soc2.md",
+      "sha256": "03dee28dcdf0d2019757ac0224b517dc598e6ca3d184576af484deee8663430b"
+    },
+    {
+      "type": "tax",
+      "path": "vendor-packets/VND-1011-v2/tax.md",
+      "sha256": "0bd91c2a0795a6f1435e637f6fb900de4b543bfba01c04efb65e54905de68971"
     }
   ]
 }

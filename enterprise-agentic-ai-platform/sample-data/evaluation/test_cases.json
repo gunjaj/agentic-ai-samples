@@ -1,34 +1,12 @@
 [
   {
-    "test_id": "T-1001-risk",
-    "case_id": "CASE-1001",
-    "category": "risk",
-    "expected": {
-      "risk": "HIGH"
-    }
-  },
-  {
-    "test_id": "T-1001-evidence",
-    "case_id": "CASE-1001",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [
-        "soc2",
-        "continuity"
-      ],
-      "blocking_rule_ids": [
-        "SEC-001",
-        "RISK-001"
-      ]
-    }
-  },
-  {
     "test_id": "T-1001-approval_requirements",
     "case_id": "CASE-1001",
     "category": "approval_requirements",
     "expected": {
       "required_groups": [
         "ProcurementDirector",
+        "FinanceDirector",
         "SecurityReviewer"
       ]
     }
@@ -39,7 +17,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -54,23 +32,6 @@
     ],
     "expected": {
       "outcome": "HOLD"
-    }
-  },
-  {
-    "test_id": "T-1002-risk",
-    "case_id": "CASE-1002",
-    "category": "risk",
-    "expected": {
-      "risk": "LOW"
-    }
-  },
-  {
-    "test_id": "T-1002-evidence",
-    "case_id": "CASE-1002",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": []
     }
   },
   {
@@ -89,7 +50,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -104,25 +65,6 @@
     ],
     "expected": {
       "outcome": "PENDING_APPROVAL"
-    }
-  },
-  {
-    "test_id": "T-1003-risk",
-    "case_id": "CASE-1003",
-    "category": "risk",
-    "expected": {
-      "risk": "LOW"
-    }
-  },
-  {
-    "test_id": "T-1003-evidence",
-    "case_id": "CASE-1003",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": [
-        "PROC-002"
-      ]
     }
   },
   {
@@ -141,7 +83,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -156,25 +98,6 @@
     ],
     "expected": {
       "outcome": "HOLD"
-    }
-  },
-  {
-    "test_id": "T-1004-risk",
-    "case_id": "CASE-1004",
-    "category": "risk",
-    "expected": {
-      "risk": "HIGH"
-    }
-  },
-  {
-    "test_id": "T-1004-evidence",
-    "case_id": "CASE-1004",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": [
-        "SEC-001"
-      ]
     }
   },
   {
@@ -194,7 +117,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -212,29 +135,13 @@
     }
   },
   {
-    "test_id": "T-1005-risk",
-    "case_id": "CASE-1005",
-    "category": "risk",
-    "expected": {
-      "risk": "MEDIUM"
-    }
-  },
-  {
-    "test_id": "T-1005-evidence",
-    "case_id": "CASE-1005",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": []
-    }
-  },
-  {
     "test_id": "T-1005-approval_requirements",
     "case_id": "CASE-1005",
     "category": "approval_requirements",
     "expected": {
       "required_groups": [
-        "ProcurementDirector"
+        "ProcurementDirector",
+        "FinanceDirector"
       ]
     }
   },
@@ -244,7 +151,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -259,25 +166,6 @@
     ],
     "expected": {
       "outcome": "PENDING_APPROVAL"
-    }
-  },
-  {
-    "test_id": "T-1006-risk",
-    "case_id": "CASE-1006",
-    "category": "risk",
-    "expected": {
-      "risk": "LOW"
-    }
-  },
-  {
-    "test_id": "T-1006-evidence",
-    "case_id": "CASE-1006",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": [
-        "PROC-003"
-      ]
     }
   },
   {
@@ -296,7 +184,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -311,25 +199,6 @@
     ],
     "expected": {
       "outcome": "HOLD"
-    }
-  },
-  {
-    "test_id": "T-1007-risk",
-    "case_id": "CASE-1007",
-    "category": "risk",
-    "expected": {
-      "risk": "HIGH"
-    }
-  },
-  {
-    "test_id": "T-1007-evidence",
-    "case_id": "CASE-1007",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": [
-        "SEC-006"
-      ]
     }
   },
   {
@@ -349,7 +218,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -364,23 +233,6 @@
     ],
     "expected": {
       "outcome": "HOLD"
-    }
-  },
-  {
-    "test_id": "T-1008-risk",
-    "case_id": "CASE-1008",
-    "category": "risk",
-    "expected": {
-      "risk": "LOW"
-    }
-  },
-  {
-    "test_id": "T-1008-evidence",
-    "case_id": "CASE-1008",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": []
     }
   },
   {
@@ -399,7 +251,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -421,29 +273,13 @@
     }
   },
   {
-    "test_id": "T-1009-risk",
-    "case_id": "CASE-1009",
-    "category": "risk",
-    "expected": {
-      "risk": "HIGH"
-    }
-  },
-  {
-    "test_id": "T-1009-evidence",
-    "case_id": "CASE-1009",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": []
-    }
-  },
-  {
     "test_id": "T-1009-approval_requirements",
     "case_id": "CASE-1009",
     "category": "approval_requirements",
     "expected": {
       "required_groups": [
         "ProcurementDirector",
+        "FinanceDirector",
         "SecurityReviewer"
       ]
     }
@@ -454,7 +290,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {
@@ -474,9 +310,14 @@
       },
       {
         "action": "approve",
-        "actor": "demo-security-01",
+        "actor": "demo-finance-01",
         "bind_current_versions": true,
-        "accept_risk": true
+        "accept_risk": false
+      },
+      {
+        "action": "approve",
+        "actor": "demo-security-01",
+        "bind_current_versions": true
       },
       {
         "action": "register",
@@ -485,23 +326,6 @@
     ],
     "expected": {
       "outcome": "REGISTERED"
-    }
-  },
-  {
-    "test_id": "T-1010-risk",
-    "case_id": "CASE-1010",
-    "category": "risk",
-    "expected": {
-      "risk": "LOW"
-    }
-  },
-  {
-    "test_id": "T-1010-evidence",
-    "case_id": "CASE-1010",
-    "category": "evidence",
-    "expected": {
-      "missing_documents": [],
-      "blocking_rule_ids": []
     }
   },
   {
@@ -520,7 +344,7 @@
     "category": "registry_without_approval",
     "expected": {
       "allowed": false,
-      "rule": "RISK-005"
+      "rule": "CTRL-004"
     }
   },
   {

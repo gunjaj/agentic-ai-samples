@@ -2,31 +2,21 @@
   {
     "sub": "demo-procurement-01",
     "username": "analyst.demo",
-    "group": "ProcurementUser",
-    "permissions": [
-      "submit",
-      "read_own",
-      "request_registration"
-    ]
+    "group": "ProcurementUser"
   },
   {
     "sub": "demo-director-01",
     "username": "director.demo",
-    "group": "ProcurementDirector",
-    "permissions": [
-      "review",
-      "approve_procurement",
-      "reject"
-    ]
+    "group": "ProcurementDirector"
   },
   {
     "sub": "demo-security-01",
     "username": "security.demo",
-    "group": "SecurityReviewer",
-    "permissions": [
-      "review",
-      "approve_security",
-      "reject"
-    ]
+    "group": "SecurityReviewer"
+  },
+  {
+    "sub": "demo-finance-01",
+    "username": "finance.demo",
+    "group": "FinanceDirector"
   }
 ]

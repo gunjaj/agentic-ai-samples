@@ -12,6 +12,8 @@ Annual recurring value: USD 140,000
 
 Term: 12 months
 
+Engagement start date: 2026-12-15
+
 Payment terms: net 30
 
 Scope: delivery of accounting saas, support and monthly service reporting.

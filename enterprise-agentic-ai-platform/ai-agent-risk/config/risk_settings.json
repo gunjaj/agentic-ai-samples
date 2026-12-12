@@ -1,0 +1,38 @@
+{
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "workflow_permissions": {
+    "workflow": "vendor-risk-case",
+    "actions": {
+      "upload": {
+        "groups": ["ProcurementUser"],
+        "data_scope": "assigned_cases"
+      },
+      "read_case": {
+        "groups": [
+          "ProcurementUser",
+          "ProcurementDirector",
+          "FinanceDirector",
+          "SecurityReviewer"
+        ],
+        "data_scope": "all_cases"
+      },
+      "add_review_note": {
+        "groups": ["ProcurementUser", "ProcurementDirector", "FinanceDirector", "SecurityReviewer"],
+        "data_scope": "all_cases"
+      },
+      "approve_case": {
+        "groups": ["ProcurementDirector"],
+        "data_scope": "all_cases"
+      },
+      "reject_case": {
+        "groups": ["ProcurementDirector"],
+        "data_scope": "all_cases"
+      }
+    },
+    "storage": {
+      "partition_key": "CASE#<case_id>",
+      "sort_key_records": ["SUMMARY", "SUBMISSION#<timestamp>#<submission_id>", "NOTE#<timestamp>#<note_id>"],
+      "case_prefix": "cases/<case_id>/"
+    }
+  }
+}

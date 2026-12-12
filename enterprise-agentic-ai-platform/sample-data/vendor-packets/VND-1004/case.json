@@ -12,9 +12,9 @@
   },
   "submitted_by": "demo-procurement-01",
   "assessment_date": "2026-12-04",
-  "policy_version": "1.0.0",
+  "policy_version": "1.3.2",
   "recommendation_version": 1,
-  "evidence_digest": "853cf5cf0437790909b72c01c06c774c39db21b16c67159d9f3c07dde87767b2",
+  "evidence_digest": "e8a741140216656d3decfc0dea80630125263387818347cff26b5776e40999fa",
   "documents": [
     {
       "type": "application",
@@ -34,7 +34,7 @@
     {
       "type": "proposal",
       "path": "vendor-packets/VND-1004/proposal.md",
-      "sha256": "cbfa1c8180bc3c08d4f69dcf0a16062e5e3c9b3e17331dc1108285c0a8adcc0b"
+      "sha256": "9940c3e85212f4cf5ab2c4fe44776ce90283947bea94ce52b8f98fb34153d746"
     },
     {
       "type": "soc2",
@@ -52,5 +52,6 @@
       "sha256": "5999d35a92f04a802a96a697a80f062b1e3118cdecd05607c750062da3ebd8d9"
     }
   ],
-  "state": "SUBMITTED"
+  "state": "SUBMITTED",
+  "registration_requested": true
 }

@@ -1,0 +1,54 @@
+{
+  "roles": [
+    {
+      "group": "ProcurementUser",
+      "name": "Procurement Analyst",
+      "description": "Prepares vendor onboarding requests and reviews case status."
+    },
+    {
+      "group": "ProcurementDirector",
+      "name": "Procurement Director",
+      "description": "Reviews procurement decisions and onboarding requests."
+    },
+    {
+      "group": "FinanceDirector",
+      "name": "Finance Director",
+      "description": "Reviews financial exposure and approval requests."
+    },
+    {
+      "group": "SecurityReviewer",
+      "name": "Security Reviewer",
+      "description": "Reviews security evidence and escalated findings."
+    }
+  ],
+  "agents": [
+    {
+      "id": "ai-agent-risk",
+      "name": "AI Agent Risk",
+      "description": "Vendor-risk assessment workflow; role-based case actions are defined, with the authenticated case service still to be implemented.",
+      "project": "ai-agent-risk",
+      "milestone": 2,
+      "status": "In progress",
+      "available_to": [
+        "ProcurementUser",
+        "ProcurementDirector",
+        "FinanceDirector",
+        "SecurityReviewer"
+      ]
+    },
+    {
+      "id": "ai-agent-knowledge",
+      "name": "Enterprise Knowledge Assistant",
+      "description": "Answers enterprise questions using approved, versioned knowledge sources.",
+      "project": "ai-agent-knowledge",
+      "milestone": 4,
+      "status": "Planned",
+      "available_to": [
+        "ProcurementUser",
+        "ProcurementDirector",
+        "FinanceDirector",
+        "SecurityReviewer"
+      ]
+    }
+  ]
+}

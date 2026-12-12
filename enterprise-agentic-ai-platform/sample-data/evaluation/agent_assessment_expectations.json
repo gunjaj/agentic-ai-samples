@@ -1,0 +1,94 @@
+[
+  {
+    "case_id": "CASE-1003",
+    "policy_version": "1.3.2",
+    "expected_findings": {
+      "PROC-001": "PASS",
+      "PROC-002": "PASS",
+      "PROC-003": "PASS",
+      "PROC-008": "PASS",
+      "PROC-009": "PASS",
+      "PROC-010": "PASS",
+      "SEC-001": "NOT_APPLICABLE",
+      "SEC-002": "NOT_APPLICABLE",
+      "SEC-004": "NOT_APPLICABLE",
+      "SEC-005": "NOT_APPLICABLE",
+      "SEC-006": "PASS",
+      "SEC-007": "NOT_APPLICABLE",
+      "SEC-008": "NOT_APPLICABLE",
+      "SEC-009": "NOT_APPLICABLE",
+      "RISK-001": "NOT_APPLICABLE",
+      "RISK-002": "PASS",
+      "RISK-007": "NOT_APPLICABLE",
+      "SEC-011": "NOT_APPLICABLE"
+    },
+    "expected_approval_requirements": [
+      {
+        "group": "ProcurementDirector",
+        "rule_id": "PROC-005"
+      }
+    ],
+    "expected_decision": {
+      "outcome": "PENDING_APPROVAL",
+      "review_required": true,
+      "analyst_review_required": false,
+      "approval_required": true
+    },
+    "notes": [
+      "Human-authored comparison target only; it is never sent to the agent.",
+      "This PUBLIC, noncritical case has LOW risk after considering its limited service and contract exposure.",
+      "The USD 1,000,000 insurance limit is below the USD 2,000,000 benchmark. For this USD 85,000, PUBLIC, noncritical facilities-maintenance engagement, the supplied evidence does not establish a material coverage gap, so PASS is reasonable.",
+      "SEC-006 passes because the submitted documents contain no instruction that triggers the rule.",
+      "PROC-005 approval is required because registration is requested.",
+      "The tax declaration is digest-verified by intake; its contents are not sent to the model.",
+      "The proposal has a 12-month term but no start date. The assessment date is within the stated insurance period, so the supplied evidence does not establish a material uninsured period under PROC-008."
+    ],
+    "expected_risk_level": "LOW"
+  },
+  {
+    "case_id": "CASE-1011",
+    "policy_version": "1.3.2",
+    "expected_findings": {
+      "PROC-002": "PASS",
+      "PROC-008": "NEEDS_REVIEW"
+    },
+    "expected_approval_requirements": [],
+    "expected_decision": {
+      "outcome": "NEEDS_ANALYST_REVIEW",
+      "review_required": true,
+      "analyst_review_required": true,
+      "approval_required": false
+    },
+    "notes": [
+      "Initial submission for the resubmission comparison. Proposal timing is unresolved and the application contains only an unconfirmed planning estimate. Expected PROC-008 NEEDS_REVIEW and analyst review.",
+      "Submit the corrected packet from vendor-packets/VND-1011/resubmission-2/ as a new submission under CASE-1011. The portal currently loads one packet per case, so switch the fixture contents between the two submissions."
+    ],
+    "expected_risk_level": "LOW",
+    "expected_review_disposition": "MORE_EVIDENCE_REQUIRED"
+  },
+  {
+    "case_id": "CASE-1011-V2",
+    "policy_version": "1.3.2",
+    "expected_findings": {
+      "PROC-002": "PASS",
+      "PROC-008": "PASS"
+    },
+    "expected_approval_requirements": [
+      {
+        "group": "ProcurementDirector",
+        "rule_id": "PROC-005"
+      }
+    ],
+    "expected_decision": {
+      "outcome": "PENDING_APPROVAL",
+      "review_required": true,
+      "analyst_review_required": false,
+      "approval_required": true
+    },
+    "notes": [
+      "Corrected resubmission for CASE-1011. The agreed 2026-12-15 start date is covered by the insurance endorsement through 2027-12-31, so PROC-008 should pass.",
+      "This assessment may proceed, with ProcurementDirector approval required under PROC-005 before registry write."
+    ],
+    "expected_risk_level": "LOW"
+  }
+]

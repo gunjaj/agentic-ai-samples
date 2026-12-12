@@ -12,6 +12,8 @@ Annual recurring value: USD 155,000
 
 Term: 12 months
 
+Engagement start date: 2026-12-15
+
 Payment terms: net 30
 
 Scope: delivery of regional freight, support and monthly service reporting.

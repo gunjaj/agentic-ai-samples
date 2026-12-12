@@ -12,7 +12,7 @@
   },
   "submitted_by": "demo-procurement-01",
   "assessment_date": "2026-12-04",
-  "policy_version": "1.0.0",
+  "policy_version": "1.3.2",
   "recommendation_version": 1,
   "evidence_digest": "ffaa6cdaefedc9a264f9625ea089215fb0ba488c7e9b22a020ce91f8a886199d",
   "documents": [
@@ -52,5 +52,6 @@
       "sha256": "9de5ab8fe7df6b8a64574ba4adcd38a6f33476e14078f1984566c8199e95a6d5"
     }
   ],
-  "state": "SUBMITTED"
+  "state": "SUBMITTED",
+  "registration_requested": true
 }

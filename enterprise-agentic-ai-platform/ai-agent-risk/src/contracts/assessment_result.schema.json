@@ -1,0 +1,232 @@
+{
+  "$defs": {
+    "ApprovalRequirement": {
+      "additionalProperties": false,
+      "description": "A policy-required approval that must be collected by the workflow.",
+      "properties": {
+        "group": {
+          "enum": [
+            "ProcurementDirector",
+            "FinanceDirector",
+            "SecurityReviewer"
+          ],
+          "title": "Group",
+          "type": "string"
+        },
+        "rule_id": {
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "required_action": {
+          "maxLength": 120,
+          "title": "Required Action",
+          "type": "string"
+        },
+        "rationale": {
+          "maxLength": 120,
+          "title": "Rationale",
+          "type": "string"
+        }
+      },
+      "required": [
+        "group",
+        "rule_id",
+        "required_action",
+        "rationale"
+      ],
+      "title": "ApprovalRequirement",
+      "type": "object"
+    },
+    "AssessmentDecision": {
+      "additionalProperties": false,
+      "description": "Code-derived overall assessment state and outstanding human actions.",
+      "properties": {
+        "outcome": {
+          "enum": [
+            "HOLD",
+            "NEEDS_ANALYST_REVIEW",
+            "PENDING_APPROVAL",
+            "CLEAR"
+          ],
+          "title": "Outcome",
+          "type": "string"
+        },
+        "review_required": {
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "analyst_review_required": {
+          "title": "Analyst Review Required",
+          "type": "boolean"
+        },
+        "approval_required": {
+          "title": "Approval Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "outcome",
+        "review_required",
+        "analyst_review_required",
+        "approval_required"
+      ],
+      "title": "AssessmentDecision",
+      "type": "object"
+    },
+    "AssessmentResultFinding": {
+      "additionalProperties": false,
+      "description": "A finding with the requirement copied from the policy catalog.",
+      "properties": {
+        "rule_id": {
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "outcome": {
+          "enum": [
+            "PASS",
+            "BLOCK",
+            "NEEDS_REVIEW",
+            "NOT_APPLICABLE"
+          ],
+          "title": "Outcome",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceCitation"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "rationale": {
+          "maxLength": 1024,
+          "title": "Rationale",
+          "type": "string"
+        },
+        "needs_analyst_review": {
+          "title": "Needs Analyst Review",
+          "type": "boolean"
+        },
+        "requirement": {
+          "title": "Requirement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rule_id",
+        "outcome",
+        "evidence",
+        "rationale",
+        "needs_analyst_review",
+        "requirement"
+      ],
+      "title": "AssessmentResultFinding",
+      "type": "object"
+    },
+    "EvidenceCitation": {
+      "additionalProperties": false,
+      "description": "A verifiable quote from a document submitted with the case.",
+      "properties": {
+        "document_type": {
+          "title": "Document Type",
+          "type": "string"
+        },
+        "document_path": {
+          "title": "Document Path",
+          "type": "string"
+        },
+        "quote": {
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_type",
+        "document_path",
+        "quote"
+      ],
+      "title": "EvidenceCitation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Final assessment output including the decision derived by the runner.",
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "policy_version": {
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "summary": {
+      "maxLength": 200,
+      "title": "Summary",
+      "type": "string"
+    },
+    "risk_level": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ],
+      "title": "Risk Level",
+      "type": "string"
+    },
+    "findings": {
+      "items": {
+        "$ref": "#/$defs/AssessmentResultFinding"
+      },
+      "title": "Findings",
+      "type": "array"
+    },
+    "approval_requirements": {
+      "items": {
+        "$ref": "#/$defs/ApprovalRequirement"
+      },
+      "title": "Approval Requirements",
+      "type": "array"
+    },
+    "run_id": {
+      "pattern": "^[0-9a-f]{32}$",
+      "title": "Run Id",
+      "type": "string"
+    },
+    "started_at": {
+      "format": "date-time",
+      "title": "Started At",
+      "type": "string"
+    },
+    "evidence_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Evidence Digest",
+      "type": "string"
+    },
+    "citation_warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Citation Warnings",
+      "type": "array"
+    },
+    "decision": {
+      "$ref": "#/$defs/AssessmentDecision"
+    }
+  },
+  "required": [
+    "case_id",
+    "policy_version",
+    "summary",
+    "risk_level",
+    "findings",
+    "approval_requirements",
+    "run_id",
+    "started_at",
+    "evidence_digest",
+    "decision"
+  ],
+  "title": "Vendor Risk Assessment Result",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
